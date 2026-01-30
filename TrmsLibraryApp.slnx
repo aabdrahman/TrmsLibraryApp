@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TrmsLibraryApp.ApiService/TrmsLibraryApp.ApiService.csproj" />
+  <Project Path="TrmsLibraryApp.AppHost/TrmsLibraryApp.AppHost.csproj" />
+  <Project Path="TrmsLibraryApp.ServiceDefaults/TrmsLibraryApp.ServiceDefaults.csproj" />
+  <Project Path="TrmsLibraryApp.Web/TrmsLibraryApp.Web.csproj" />
+</Solution>
